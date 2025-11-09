@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KazHotels - Best Hotels in Kazakhstan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-main">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <span class="logo-text">🏨 KazHotels</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="reviews.html">Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Contacts</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h1 class="hero-title">Find the Perfect Hotel in Kazakhstan</h1>
+                    <p class="hero-subtitle">Top-rated hotels in Astana, Almaty, and Aktau</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="filter-card">
+                        <h3 class="filter-title">Filter by City</h3>
+                        <div class="row g-3">
+                            <div class="col-md-3">
+                                <button class="btn-filter active" data-city="all">All Cities</button>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="btn-filter" data-city="astana">Astana</button>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="btn-filter" data-city="almaty">Almaty</button>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="btn-filter" data-city="aktau">Aktau</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotels Section -->
+    <section class="hotels-section">
+        <div class="container">
+            <div class="row" id="hotelsContainer">
+                <!-- Hotel 1 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="astana">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://cache.marriott.com/is/image/marriotts7prod/rz-tserz-rc-tserz-meeting-ex-10705-32263:Feature-Hor?wid=1920&fit=constrain" alt="The Ritz-Carlton Astana">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">The Ritz-Carlton Astana</h4>
+                            <p class="hotel-location">📍 Astana</p>
+                            <p class="hotel-description">A luxury hotel in the city center with panoramic views</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 126,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="The Ritz-Carlton Astana" data-price="85,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 2 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="astana">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://mmf5angy1.twic.pics/sites/default/files/2025-08/https___images.ctfassets.net_944fk97h13dc_4PXzdwqNlNtqTtu10A45NS_fd1f0bb1224d1617daf9ee5bdf28d8b4_hero_image.jpg" alt="Rixos President Astana">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">Rixos President Astana</h4>
+                            <p class="hotel-location">📍 Astana</p>
+                            <p class="hotel-description">Elegant hotel with world-class service and a spa center</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 80,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="Rixos President Astana" data-price="75,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 3 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="astana">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/82/6c/39/exterior.jpg?w=900&h=-1&s=1" alt="Hilton Astana">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">Hilton Astana</h4>
+                            <p class="hotel-location">📍 Astana</p>
+                            <p class="hotel-description">Modern hotel with business facilities and conference halls</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 98,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="Hilton Astana" data-price="65,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 4 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="almaty">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://cache.marriott.com/is/image/marriotts7prod/rz-alarz-exterior-evening-2-28428:Feature-Hor?wid=1920&fit=constrain" alt="The Ritz-Carlton Almaty">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">The Ritz-Carlton Almaty</h4>
+                            <p class="hotel-location">📍 Almaty</p>
+                            <p class="hotel-description">Premium hotel at the foot of the mountains with fine dining</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 240,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="The Ritz-Carlton Almaty" data-price="90,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 5 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="almaty">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://digital.ihg.com/is/image/ihg/intercontinental-almaty-7708154525-2x1" alt="InterContinental Almaty">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">InterContinental Almaty</h4>
+                            <p class="hotel-location">📍 Almaty</p>
+                            <p class="hotel-description">Iconic hotel in the heart of Kazakhstan’s cultural capital</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 150,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="InterContinental Almaty" data-price="70,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 6 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="almaty">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://mmf5angy1.twic.pics/sites/default/files/2025-08/012.jpg" alt="Rixos Almaty">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">Rixos Almaty</h4>
+                            <p class="hotel-location">📍 Almaty</p>
+                            <p class="hotel-description">Luxury resort with water park and entertainment</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 210,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="Rixos Almaty" data-price="80,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 7 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="aktau">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://attaches.1001tur.ru/hotels/gallery/647890/6181660366277.jpg" alt="Rixos Water World Aktau">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">Rixos Water World Aktau</h4>
+                            <p class="hotel-location">📍 Aktau</p>
+                            <p class="hotel-description">Beachfront resort on the coast of the Caspian Sea</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 130,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="Rixos Water World Aktau" data-price="55,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 8 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="aktau">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://www.ticati.com/img/hotel/2399420s.jpg" alt="Holiday Inn Aktau">
+                            <span class="hotel-badge">⭐ 5 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">Holiday Inn Aktau</h4>
+                            <p class="hotel-location">📍 Aktau</p>
+                            <p class="hotel-description">Modern hotel with sea view and beach access</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 40,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="Holiday Inn Aktau" data-price="45,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel 9 -->
+                <div class="col-lg-4 col-md-6 mb-4 hotel-item" data-city="aktau">
+                    <div class="hotel-card">
+                        <div class="hotel-image">
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/754177292.jpg?k=c85027febd9ce5f2251e9f622beec640edb8d623f21cc89e8a8364c07155fae5&o=" alt="Caspian Riviera Grand Palace">
+                            <span class="hotel-badge">⭐ 4 stars</span>
+                        </div>
+                        <div class="hotel-content">
+                            <h4 class="hotel-name">Caspian Riviera Grand Palace</h4>
+                            <p class="hotel-location">📍 Aktau</p>
+                            <p class="hotel-description">Cozy hotel with family rooms and swimming pool</p>
+                            <div class="hotel-footer">
+                                <div class="hotel-price">from 38,000 ₸</div>
+                                <button class="btn-book" data-bs-toggle="modal" data-bs-target="#bookingModal" data-hotel="Caspian Riviera Grand Palace" data-price="38,000">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Book a Room</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm">
+                        <div class="mb-3">
+                            <label class="form-label">Hotel</label>
+                            <input type="text" class="form-control" id="modalHotelName" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Price per Night</label>
+                            <input type="text" class="form-control" id="modalPrice" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your Name *</label>
+                            <input type="text" class="form-control" id="guestName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email *</label>
+                            <input type="email" class="form-control" id="guestEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Phone *</label>
+                            <input type="tel" class="form-control" id="guestPhone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Check-in Date *</label>
+                            <input type="date" class="form-control" id="checkIn" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Check-out Date *</label>
+                            <input type="date" class="form-control" id="checkOut" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="footer-title">About KazHotels</h5>
+                    <p class="footer-text">Your reliable partner in finding the best hotels in Kazakhstan. We offer only verified hotels with high ratings.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="contacts.html">Contacts</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="footer-title">Contacts</h5>
+                    <p class="footer-text">📧 info@kazhotels.kz<br>📞 +7 (7172) 55-55-55<br>📍 Astana, Kazakhstan</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright">&copy; 2025 KazHotels. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
